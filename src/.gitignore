@@ -1,0 +1,9 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.out
+vectorforge
+
+# Runtime WAL / log files
+*.wal
+*.log
