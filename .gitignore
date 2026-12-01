@@ -3,6 +3,7 @@
 *.o
 *.out
 vectorforge
+.vscode/c_cpp_properties.json
 
 # Runtime WAL / log files
 *.wal
